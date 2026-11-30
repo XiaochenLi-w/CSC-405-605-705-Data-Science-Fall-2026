@@ -170,6 +170,8 @@ To accommodate this, we will move through the material at a slightly faster pace
 
 **Quiz 3**
 
+[Answers for Quiz 3](slides/Answers_for_Quiz_3.pdf)
+
 ### *No class on November 25 –  November 29 - Thanksgiving holiday
 
 ### Day 28: Monday, November 30
