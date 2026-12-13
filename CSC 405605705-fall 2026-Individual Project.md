@@ -158,6 +158,20 @@ Simply accepting AI-generated suggestions without critical evaluation or explana
 
 ### Appendix
 
+**Examples of Outstanding Project Reports**
+
+With the authors’ permission, I’m sharing three outstanding project reports from this semester. Feel free to browse them to see how your classmates organized their reports, presented their findings, worked with LLMs, and explained their conclusions.
+
+- [Project Report Example 1](example projects/Project_Example1.pdf)
+  
+- [Project Report Example 2](example projects/Project_Example2.pdf)
+  
+- [Project Report Example 3](example projects/Project_Example3.pdf)
+
+Thank you to the three students for their hard work and for sharing their reports with the class.
+
+**Datasets Examples**
+
 The datasets listed below were used by students in the last semester. You may use them as references when selecting a topic, but you must choose a different dataset for your own project. This policy promotes fairness and ensures that each student develops an original analysis rather than relying on materials or solutions from previous classes.
 
 - Fast Food Consumption & Health Impact Dataset
