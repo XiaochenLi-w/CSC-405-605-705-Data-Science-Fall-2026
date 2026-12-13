@@ -162,11 +162,11 @@ Simply accepting AI-generated suggestions without critical evaluation or explana
 
 With the authors’ permission, I’m sharing three outstanding project reports from this semester. Feel free to browse them to see how your classmates organized their reports, presented their findings, worked with LLMs, and explained their conclusions.
 
-- [Project Report Example 1](example projects/Project_Example1.pdf)
+- [Project Report Example 1](example_projects/Project_Example1.pdf)
   
-- [Project Report Example 2](example projects/Project_Example2.pdf)
+- [Project Report Example 2](example_projects/Project_Example2.pdf)
   
-- [Project Report Example 3](example projects/Project_Example3.pdf)
+- [Project Report Example 3](example_projects/Project_Example3.pdf)
 
 Thank you to the three students for their hard work and for sharing their reports with the class.
 
